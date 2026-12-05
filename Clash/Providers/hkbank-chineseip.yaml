@@ -12,3 +12,5 @@ payload:
   - DOMAIN-SUFFIX,lcf.im
   - DOMAIN-SUFFIX,maoxing.ren
   - DOMAIN-SUFFIX,singhand.com
+  # happy
+  - DOMAIN-SUFFIX,happy-next.com
